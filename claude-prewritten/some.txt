@@ -1,0 +1,28 @@
+
+Create a claud-token-estimates that can be toggled on and of via commandos and that gives token estimates (of what the task did cost) at the end of each response. Try to implement it in a way that uses very few tokens each times it is excecuted.
+
+
+i think you are not creating the skill correctly. You keep placing it into this folder 
+C:\Users\econometrics\AppData\Roaming\Claude\local-agent-mode-sessions\skills-plugin\0b0e75d9-ef4b-4b2f-ae5a-2516e28f8984\a2364fe7-4ec1-4800-9f12-1d159d0d2d79\skills\chrome-artifact\templates
+but the skill should end up at this path ~/.claude/skills/<skill-name>/SKILL.md
+Maybe that what you are doing wrong?
+
+I have got my slash-commands linked with github. Do you think its a good idea to do the same with the skills?
+Eventually I will probably be working with not only my own skills but also with skills that others have recreated. At best those external skills shall on be linked in the gitub repo. Still when cloning the skills folder on another computer using my github repo it needs to pull the contents for the external skills aswell.
+
+
+
+/context
+
+
+
+https://github.com/hesreallyhim/awesome-claude-code/blob/main/README_ALTERNATIVES/README_FLAT_COMMANDS_CREATED.md^
+/create_command
+
+
+The icon for 100% should be #d9347e. 
+The script is not triggered when computer is sleeping.
+
+
+
+I am using either FortiClient VPN or OpenVPN Connect. I dont want to open the app and manually enter my credentials each time. Instead I would like to add add toggable element to the bottom right of my taskbar. Clicking on it shall disable or enable the vpn, my credentials shall be saved somewhere save on my pc (potentially encripted). Is that possible on windows? 

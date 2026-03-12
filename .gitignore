@@ -1,0 +1,29 @@
+# Dependencies
+**/node_modules/
+**/package-lock.json
+
+# Browser profile data (cookies, sessions, login state — never commit)
+claude-control/claude_profile/
+
+# Runtime / state files
+claude-control/updater-state.txt
+claude-control/claude_check.log
+*.log
+
+# Email temp / index files (may contain personal data)
+claude-mail/temp_emails.json
+claude-mail/mbox_index.db
+claude-mail/mbox_index.db-*
+
+# Local Claude settings (may contain machine-specific config)
+**/.claude/settings.local.json
+
+# Scratch / output files
+skillsize.txt
+skill_out.txt
+claude-token-estimates/
+
+# API keys / secrets — if a .env file is ever added
+.env
+.env.*
+!.env.example
